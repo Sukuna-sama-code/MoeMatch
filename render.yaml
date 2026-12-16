@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: moematch-anime-engine
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: MOEMATCH_SESSION_SECRET
+        generateValue: true
+      - key: MOEMATCH_DB_PATH
+        value: /app/data/moematch_users.db

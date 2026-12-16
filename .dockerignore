@@ -1,0 +1,22 @@
+dataset_2025/
+dataset_2026/
+*.zip
+anime-layout (1).html
+.git/
+.gitignore
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.env
+.env.*
+data/moematch_users.db
+data/moematch_users.db-wal
+data/moematch_users.db-shm
+.streamlit/
+.pytest_cache/
+tests/
+scripts/
+app.py
+GEMINI.md
+requirements.txt

@@ -1,0 +1,27 @@
+# Raw source datasets & archives (excluded so repo stays light; processed artifacts are tracked)
+dataset_2025/
+dataset_2026/
+*.zip
+anime-layout (1).html
+
+# Local user auth database & environment secrets
+data/moematch_users.db
+data/moematch_users.db-wal
+data/moematch_users.db-shm
+.env
+.env.*
+
+# Python / IDE caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+.DS_Store
+
+# Keep processed master catalog and precomputed ML artifacts tracked for zero-training cloud deploys
+!data/anime_master.parquet
+!artifacts/
+!artifacts/**
